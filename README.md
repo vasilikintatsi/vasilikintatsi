@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Vasiliki Ntatsi 👋
 
-<!--
-**vasilikintatsi/vasilikintatsi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Business Administration student at the University of West Attica, specializing in Information Systems. I’m interested in data analysis, financial reporting, and the ways technology can support business.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Studying Business Administration – Information Systems
+- 📊 Experience with statistical analysis and hypothesis testing using SPSS
+- 💼 Internship experience in bookkeeping, payroll reconciliation, and tax processes
+- 🌱 Currently building my skills in Python, SQL, and information systems
+
+## Skills
+
+- **Data & software:** Python, SQL, SPSS, Microsoft Office
+- **Areas:** Statistical analysis, hypothesis testing, financial reporting, bookkeeping
+
+## Experience & activities
+
+- Assistant Accountant Intern at the Hellenic Investors Association (ΣΕΔ)
+- Volunteer support for student theses and data analysis
+- EY FAAS Virtual Job Simulation
+- Erasmus+ Athens BIP and International Business Hackathon
+
+## Languages
+
+- English — Native speaker
+- German — B1 (Goethe-Zertifikat; 3 of 4 units completed)
